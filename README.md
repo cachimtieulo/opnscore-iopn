@@ -178,6 +178,7 @@ team during the Builder's Programme.
 
 - `docs/PITCH.md` — one-pager.
 - `docs/DECK.md` — slide-by-slide deck content.
+- `docs/TOKENOMICS.md` — planned $SCORE token design (pre-TGE).
 
 ## Security notes
 

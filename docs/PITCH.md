@@ -57,6 +57,14 @@ Builder's Programme support to move from PoC to production: NeoID integration wi
 the IOPn team, a security audit, an institutional liquidity partner for the
 lending pool, and GTM through the IOPn ecosystem.
 
+## Token (planned, pre-TGE)
+
+No token is live yet. A governance + utility token (**$SCORE**, working name) is
+planned for **Q2 2026**, after audit and mainnet beta. It powers
+identity-weighted governance, insurance-backstop staking, and fee distribution,
+and launches via our own sybil-resistant airdrop (one NeoID, one claim, scaled by
+reputation). Full design in `docs/TOKENOMICS.md`.
+
 ## Roadmap
 
 - **Now (PoC):** full mechanics live & verified on testnet, NeoID adapter built.
