@@ -1,7 +1,6 @@
 "use client";
 
 import { useAccount } from "wagmi";
-import { keccak256, toHex } from "viem";
 import { contracts } from "@/lib/contracts";
 import { useTx } from "@/lib/useTx";
 
@@ -11,11 +10,10 @@ export function IdentityCard() {
 
   function verify() {
     if (!address) return;
-    const didHash = keccak256(toHex(`did:opn:${address}`));
     run("Verify identity", {
       ...contracts.identity,
-      functionName: "verify",
-      args: [address, didHash],
+      functionName: "selfVerify",
+      args: [],
     });
   }
 
@@ -47,8 +45,8 @@ export function IdentityCard() {
         </button>
       </div>
       <p className="hint" style={{ marginTop: 14, marginBottom: 0 }}>
-        Demo note: uses a mock DID registry. <code>verify</code> is sent by the
-        registry owner (Hardhat account #0).
+        Demo note: uses a mock DID registry with self-service verification — any
+        wallet can verify itself. In production this reads IOPn&apos;s NeoID.
       </p>
     </div>
   );

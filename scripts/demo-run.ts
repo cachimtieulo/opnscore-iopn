@@ -32,8 +32,7 @@ async function main() {
 
   // 1. Identity
   if (!(await identity.isVerifiedHuman(me.address))) {
-    const did = ethers.id(`did:opn:${me.address}`);
-    await step("verify identity", identity.verify(me.address, did));
+    await step("self-verify identity", identity.selfVerify());
   } else {
     console.log("✓ identity already verified");
   }

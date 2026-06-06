@@ -3,6 +3,13 @@
 export const identityAbi = [
   {
     type: "function",
+    name: "selfVerify",
+    stateMutability: "nonpayable",
+    inputs: [],
+    outputs: [],
+  },
+  {
+    type: "function",
     name: "verify",
     stateMutability: "nonpayable",
     inputs: [

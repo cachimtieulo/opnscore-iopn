@@ -45,6 +45,27 @@ contract MockIdentityRegistry is IIdentityRegistry, Ownable {
         emit IdentityVerified(account, didHash);
     }
 
+    /**
+     * @notice Self-service verification for the public demo: any caller verifies
+     *         their OWN address, deriving a deterministic DID hash from it. This
+     *         lets anyone (judges, testers) try the full flow with any wallet.
+     *         In production, NeoIDRegistryAdapter reads the real NeoID instead.
+     */
+    function selfVerify() external {
+        bytes32 didHash = keccak256(abi.encodePacked("did:opn:", msg.sender));
+        require(
+            _didToAccount[didHash] == address(0) || _didToAccount[didHash] == msg.sender,
+            "did already used"
+        );
+        _identities[msg.sender] = Identity({
+            didHash: didHash,
+            verifiedSince: block.timestamp,
+            verified: true
+        });
+        _didToAccount[didHash] = msg.sender;
+        emit IdentityVerified(msg.sender, didHash);
+    }
+
     /// @notice Revoke an account's verified status.
     function revoke(address account) external onlyOwner {
         Identity storage id = _identities[account];

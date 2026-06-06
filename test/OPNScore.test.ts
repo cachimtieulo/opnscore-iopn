@@ -78,6 +78,13 @@ describe("OPNScore — identity-native credit & DeFi layer", () => {
       await identity.revoke(alice.address);
       expect(await identity.isVerifiedHuman(alice.address)).to.equal(false);
     });
+
+    it("lets any wallet self-verify (public demo path)", async () => {
+      expect(await identity.isVerifiedHuman(bob.address)).to.equal(false);
+      await identity.connect(bob).selfVerify();
+      expect(await identity.isVerifiedHuman(bob.address)).to.equal(true);
+      expect(await identity.didOf(bob.address)).to.not.equal(ethers.ZeroHash);
+    });
   });
 
   describe("Reputation SBT", () => {

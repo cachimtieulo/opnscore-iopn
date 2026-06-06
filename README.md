@@ -100,14 +100,14 @@ All contracts are deployed and **source-verified** on OPN's Blockscout explorer
 
 | Contract | Address |
 | --- | --- |
-| MockIdentityRegistry | `0x70ad2d71d099a2bc3cC1dD44578a3929EdCEA4c1` |
-| ReputationSBT | `0x77c56172fEFEEa47e92c4d91F018Ba5B93d8e89d` |
-| MockERC20 (USDx asset) | `0xF668894DDceA73FC117FB88619E10562AB7b93e0` |
-| MockERC20 (OPN collateral) | `0x204b69F2a6E53038497A0F694BBAAa49D68C7f7A` |
-| InterestRateModel | `0xC27A4175c428E7620CEC0ac20Bd10b62E22dc2D5` |
-| InsurancePool | `0xd6d0Ec65054853EBA9675B70FDF8F88BECF6435a` |
-| ReputationLendingPool | `0x1f696a37623321Ec0484114C4cc95b80183eFf8B` |
-| FairAirdrop | `0x8948EAd9a35FC78128E84ED4eae41Be982c33639` |
+| MockIdentityRegistry | `0x1A843Fb4CE9050dF5db89c59d9135c1A57122Ad6` |
+| ReputationSBT | `0x2A8681b474FEcD1D18F3C98f528473f75CB40EC1` |
+| MockERC20 (USDx asset) | `0x41b829E206E2A0a5a750c960d48E0AE27bF8ddB1` |
+| MockERC20 (OPN collateral) | `0x330B584a1e34059F91be8a9908494FF8c9368dcc` |
+| InterestRateModel | `0x078824435A6D137cC71Af394665A8DDBbb06AA9E` |
+| InsurancePool | `0x2f48e7b573efB79A909D3299Cd0F1233Cb1f8869` |
+| ReputationLendingPool | `0x01FEce6b3117a83861174772Cf73Faf2D9F7839F` |
+| FairAirdrop | `0x10CA6cf8F2bf33A2242E0197BB988c8e85B3c9De` |
 
 Deploy + verify yourself:
 
