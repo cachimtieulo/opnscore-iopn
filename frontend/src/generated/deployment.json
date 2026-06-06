@@ -1,0 +1,14 @@
+{
+  "chainId": 984,
+  "network": "opnTestnet",
+  "contracts": {
+    "MockIdentityRegistry": "0x70ad2d71d099a2bc3cC1dD44578a3929EdCEA4c1",
+    "ReputationSBT": "0x77c56172fEFEEa47e92c4d91F018Ba5B93d8e89d",
+    "Asset": "0xF668894DDceA73FC117FB88619E10562AB7b93e0",
+    "Collateral": "0x204b69F2a6E53038497A0F694BBAAa49D68C7f7A",
+    "InterestRateModel": "0xC27A4175c428E7620CEC0ac20Bd10b62E22dc2D5",
+    "InsurancePool": "0xd6d0Ec65054853EBA9675B70FDF8F88BECF6435a",
+    "ReputationLendingPool": "0x1f696a37623321Ec0484114C4cc95b80183eFf8B",
+    "FairAirdrop": "0x8948EAd9a35FC78128E84ED4eae41Be982c33639"
+  }
+}

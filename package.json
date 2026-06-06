@@ -1,0 +1,21 @@
+{
+  "name": "opnscore",
+  "version": "0.1.0",
+  "description": "OPNScore — Identity-native credit & reputation DeFi layer for OPN Chain (IOPn)",
+  "license": "MIT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:opn": "hardhat run scripts/deploy.ts --network opnTestnet",
+    "verify:opn": "hardhat run scripts/verify.ts --network opnTestnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.1.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.16",
+    "typescript": "^5.6.3"
+  }
+}
